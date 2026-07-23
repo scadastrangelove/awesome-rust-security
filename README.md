@@ -84,6 +84,7 @@
 - [weggli](https://github.com/googleprojectzero/weggli) - fast and robust semantic search tool for C and C++ codebases
 - [noseyparker](https://github.com/praetorian-inc/noseyparker) - command-line program that finds secrets and sensitive information in textual data and Git history.
 - [L3X](https://github.com/VulnPlanet/l3x) - AI-driven Static Analyzer
+- [rust-in-peace](https://github.com/scadastrangelove/rust-in-peace) - agentic security review harness for Rust projects, combining static triage with Miri, ASan, panic/hang detectors, and cargo-fuzz verification for unsafe/FFI and deserialization issues
 
 ### Fuzzing
 
